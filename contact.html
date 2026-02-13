@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Contact us - Z.M Fine Stitch</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="contactstyle.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+      
+      <!--Header-->
+      <header>
+        <div class="logo">
+          <img src="https://uploads.onecompiler.io/43ycg6qsx/44dabwr87/shop-logo.jpg" />
+        </div>
+        <nav>
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="service.html">Services</a>
+          <a href="contact.html" class="active">Contact</a>
+        </nav>
+      </header>
+      
+      
+      <!-- Contact / Booking Section -->
+      <section class="contact" id="contact">
+        <h2>Book Your Stitching Appointment</h2>
+        <div class="contact-container">
+          <div class="contact-info">
+            <h3>Visit Our Shop</h3>
+            <p><i class="fa-solid fa-location-dot"></i> Block-P.1, Shop No. 31, Al-Azam Square Near Manama Bakery, F.B. Area, Karachi.</p>
+            <p><i class="fa-solid fa-phone"></i> 0333 2332901 | 0307 2149046</p>
+            <p><i class="fa-solid fa-envelope"></i> zmfinestitch@gmail.com</p>
+            <p>Open: Monday – Saturday | 10 AM – 8 PM</p>
+          </div>
+          
+          <form class="contact-form" autocomplete="off">
+            <input type="text" placeholder="Full Name" required>
+            <input type="tel" placeholder="Phone Number" required>
+            <select required>
+              <option value="">Select Service</option>
+              <option>Sherwani Stitching</option>
+              <option>Coat Pant</option>
+              <option>Waist Coat</option>
+              <option>Shalwar Kameez</option>
+              <option>Shirts</option>
+              <option>Kurta Design</option>
+              <option>Alterations</option>
+            </select>
+            
+            <textarea placeholder="Additional Details (Fabric, Event Date, etc.)"></textarea>
+            <button type="submit">Submit Booking</button>
+          </form>
+          
+          <div id="success-msg" class="success-msg">
+  Booking Submitted Successfully! ✅
+</div>
+
+
+        </div>
+      </section>
+      
+      <!--Footer-Section-->
+      <footer>
+        <p>© 2026 Z.M Fine Stitch | All Rights Reserved</p>
+        <div class="social-icons">
+          <a href="https://facebook.com" target="_blank">
+            <i class="fa-brands fa-facebook"></i>
+          </a>
+          <a href="https://instagram.com" target="_blank">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+          <a href="https://wa.me/923072149046" target="_blank">
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+        </div>
+      </footer>
+      
+      <!-- WhatsApp Floating Button -->
+      <a href="https://wa.me/923072149046" class="whatsapp-float" target="_blank">
+        <i class="fa-brands fa-whatsapp"></i>
+      </a>
+      
+      <!-- Firebase SDK -->
+      <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+      <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-database.js"></script>
+
+      <script src="firebaseconfig.js"></script>
+      <script src="contactscript.js"></script>
+  </body>
+</html>
